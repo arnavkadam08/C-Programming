@@ -9,5 +9,5 @@ int main(){
     quotient = num1 / num2;
     remainder = num1 % num2;
     printf("Quotient is: %d\n", quotient);
-    printf("Remainder is: %d\n", remainder);
+    printf("Remainder is: %d\n", remainder);        
 }
