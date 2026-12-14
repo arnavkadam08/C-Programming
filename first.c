@@ -13,4 +13,5 @@ int main(){
     printf("After swapping: \n");
     printf("Number one: %d\n", num1);
     printf("Number two: %d\n", num2);
+    printf("Sum of the two numbers: %d\n", num1+num2);
 }
